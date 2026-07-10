@@ -36,6 +36,17 @@ Bu ko'p funksiyali Telegram bot agenti bo'lib, har qanday LLM provayderlari (Ope
    python bot.py
    ```
 
+## Serverga yuklash (Deploy qilish) - Render.com orqali
+
+Ushbu repozitoriyada `render.yaml` fayli mavjud, shu sababli uni [Render](https://render.com) ga juda oson yuklashingiz mumkin:
+
+1. Ushbu loyihani o'zingizning GitHub akkauntingizga yuklang.
+2. Render.com saytiga kirib, **"Blueprints"** -> **"New Blueprint Instance"** tugmasini bosing.
+3. Loyihangizning GitHub repozitoriyasini tanlang.
+4. Render sizdan `TELEGRAM_BOT_TOKEN` qiymatini kiritishingizni so'raydi (BotFather dan olingan tokenni kiriting).
+5. "Apply" yoki "Create" tugmasini bosing.
+6. Render botingizni avtomatik ishga tushiradi va u to'xtovsiz (24/7) ishlaydi!
+
 ## Foydalanish (Bot Ichida)
 
 - `/start` - Botni boshlash va asosiy ma'lumotlarni ko'rish.

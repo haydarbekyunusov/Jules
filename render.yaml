@@ -1,0 +1,9 @@
+services:
+  - type: worker
+    name: telegram-ai-agent
+    env: python
+    buildCommand: "pip install -r telegram_agent/requirements.txt"
+    startCommand: "cd telegram_agent && python bot.py"
+    envVars:
+      - key: TELEGRAM_BOT_TOKEN
+        sync: false
